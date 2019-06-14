@@ -1,0 +1,3 @@
+* I don't have a particular project in mind yet, but I am interested in developing mathematic or economic tools. To be specific, I am interested in auto generating graphs like stock graphs or other statistic graphs (or something like https://www.bilibili.com/video/av42386573?from=search&seid=16745749617348441448). Perhaps math lab has already got all the functions that I want to achieve but I just don't know how to use it, I want to make something more focused on making graphs and easy to use. 
+
+* I wonder if I can use java or python to write a practical graph generator. I think it will be helpful in some economic classes where you need to make graphs to analyze data. I know well that no one will ever use it, but I just find it interesting.
